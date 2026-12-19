@@ -7,6 +7,10 @@ responds to simulated packet loss, CRC errors, latency, and clock drift.
 The Community Edition runs with one local account. It requires no subscription,
 payment, activation key, or connection to any external SimuRa service.
 
+![SimuRa Community Edition Packet Watch console showing live OTAA join, uplink, and decoded Class A downlink](docs/images/simura-operations.png)
+
+> For full feature documentation — including radio fault simulation, seeded traffic scenarios, bulk CSV/JSON device import, and troubleshooting — see the **[User Guide](docs/USER_GUIDE.md)**.
+
 ## Run locally with Docker Compose
 
 1. Install Docker with Docker Compose.
