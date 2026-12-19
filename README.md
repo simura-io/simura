@@ -181,6 +181,14 @@ Use a fresh PostgreSQL database when running `npm run migrate`.
 > Workspace exports (`/api/export`) can contain device configuration and keys.
 > Store exported files privately.
 
+## Donations
+
+If SimuRa has been useful to you, consider making a donation to support its maintenance, LoRaWAN interoperability testing, and documentation. Donation details will be added here when available.
+
+## Sponsor development
+
+Sponsorship helps fund SimuRa’s maintenance, LoRaWAN interoperability testing, and documentation. We’ll add a project email address for sponsorship inquiries when it’s ready.
+
 ## License
 
 [MIT](LICENSE)
