@@ -9,7 +9,23 @@ payment, activation key, or connection to any external SimuRa service.
 
 ![SimuRa Community Edition Packet Watch console showing live OTAA join, uplink, and decoded Class A downlink](docs/images/simura-operations.png)
 
-> For full feature documentation — including radio fault simulation, seeded traffic scenarios, bulk CSV/JSON device import, and troubleshooting — see the **[User Guide](docs/USER_GUIDE.md)**.
+> [!TIP]
+> **New to SimuRa?** Open the complete **[User Guide (`docs/USER_GUIDE.md`)](docs/USER_GUIDE.md)** for illustrated step-by-step instructions covering setup, every console view, radio fault simulation, traffic scenarios, and troubleshooting.
+
+## Documentation Quick Guide
+
+Jump directly to any section of **[docs/USER_GUIDE.md](docs/USER_GUIDE.md)**:
+
+| Topic | What you'll find |
+| --- | --- |
+| [1. How SimuRa Works](docs/USER_GUIDE.md#1-how-simura-works) | Semtech UDP architecture and Gateway Bridge (`:1700`) vs. web UI (`:8080`) |
+| [2. Installation & Startup](docs/USER_GUIDE.md#2-installation--startup) | `.env` setup, Docker Compose startup, stopping, and full reset |
+| [3. First-Time Account Setup](docs/USER_GUIDE.md#3-first-time-account-setup) | `SETUP_TOKEN` bootstrap, password policy, and 30-minute idle timeout |
+| [4. Setup Wizard](docs/USER_GUIDE.md#4-creating-your-first-simulation-setup-wizard) | 5-step first simulation setup for OTAA/ABP and LoRaWAN `1.0.2`–`1.1` |
+| [5. Workspace Guide](docs/USER_GUIDE.md#5-workspace-guide) | Illustrated walkthrough of [Operations](docs/USER_GUIDE.md#operations-packet-watch), [Devices](docs/USER_GUIDE.md#end-devices), [Gateways](docs/USER_GUIDE.md#gateway-bench--network-servers), [Uplink & Downlinks](docs/USER_GUIDE.md#manual-uplink--class-a-downlinks), and [Scenarios](docs/USER_GUIDE.md#traffic-scenarios) |
+| [6. Radio Faults & Edge Cases](docs/USER_GUIDE.md#6-testing-radio-faults--edge-cases) | Simulating RSSI, SNR, packet loss, CRC errors, latency, and clock drift |
+| [7. Bulk Import & Exports](docs/USER_GUIDE.md#7-bulk-device-import--exports) | CSV/JSON device import, redacted UI export, and private `/api/export` |
+| [8. Troubleshooting](docs/USER_GUIDE.md#8-troubleshooting) | Fixes for `Check DNS`, Docker networking, UDP `1700`, `DevNonce`, and downlinks |
 
 ## Run locally with Docker Compose
 
