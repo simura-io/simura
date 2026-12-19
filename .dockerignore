@@ -1,0 +1,12 @@
+**
+!app.js
+!package.json
+!package-lock.json
+!lib/
+!lib/**
+!public/
+!public/**
+!migrations/
+!migrations/**
+!scripts/
+!scripts/**

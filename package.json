@@ -1,0 +1,22 @@
+{
+    "name": "simura-community",
+    "version": "0.1.0",
+    "private": true,
+    "main": "app.js",
+    "scripts": {
+        "start": "node app.js",
+        "migrate": "node scripts/migrate.js",
+        "check": "node --check app.js && node --check public/app.js && node --check public/console.js && node --check lib/simulation/manager.js && node --check scripts/migrate.js",
+        "test": "node --test --test-concurrency=1"
+    },
+    "engines": {
+        "node": ">=20"
+    },
+    "dependencies": {
+        "argon2": "^0.45.1",
+        "express": "^4.22.3",
+        "pg": "^8.23.0",
+        "socket.io": "^4.8.3"
+    },
+    "license": "MIT"
+}

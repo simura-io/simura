@@ -1,0 +1,22 @@
+:root {
+    color-scheme: light;
+    --canvas: #f3f7fa;
+    --surface: #ffffff;
+    --surface-raised: #f8fbfe;
+    --surface-soft: #eaf2f9;
+    --text: #17242e;
+    --text-muted: #526678;
+    --line: #d7e0e8;
+    --border-strong: #9aabba;
+    --primary: #2f55c7;
+    --primary-hover: #2347b1;
+    --primary-deep: #223f91;
+    --primary-soft: #e9efff;
+    --on-primary: #ffffff;
+    --success: #237a43;
+    --success-soft: #e9f5ec;
+    --warning: #9a6500;
+    --danger: #b63832;
+    --danger-soft: #fff0ed;
+    --focus: #a66600;
+}

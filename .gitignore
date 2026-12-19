@@ -1,0 +1,16 @@
+.env
+.env.*
+!.env.example
+node_modules/
+npm-debug.log*
+*.log
+runtime/
+.DS_Store
+Thumbs.db
+.vscode/
+.idea/
+*.tmp
+*.swp
+*.bak
+*.dump
+*.sql.gz
